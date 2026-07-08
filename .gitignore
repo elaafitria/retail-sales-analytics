@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+
+# VS Code
+.vscode/
+
+# Power BI temporary files
+*.pbix.lock
+
+# PostgreSQL dump
+*.backup
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
